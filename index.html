@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تیم تخصصی پروا پژو - خدمات تحقیق و پایان‌نامه</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+      <nav class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <div class="flex items-center space-x-4 space-x-reverse">
+            <div class="bg-white p-3 rounded-full w-14">
+              <img src="./assets/images/logo.png" alt="logo" class="w-full" />
+            </div>
+            <div>
+              <h1 class="text-2xl font-600 mb-2">تیم تخصصی پروا پژو</h1>
+              <p class="text-sm opacity-80">مرجع تخصصی تحقیق و پایان‌نامه</p>
+            </div>
+          </div>
+
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-6 space-x-reverse">
+            <a href="#home" class="hover:text-blue-200 transition-colors"
+              >خانه</a
+            >
+            <a href="#services" class="hover:text-blue-200 transition-colors"
+              >خدمات</a
+            >
+            <a href="#about" class="hover:text-blue-200 transition-colors"
+              >درباره ما</a
+            >
+            <a href="#contact" class="hover:text-blue-200 transition-colors"
+              >تماس</a
+            >
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobileMenuBtn"
+            class="md:hidden p-2 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors"
+          >
+            <svg
+              id="hamburgerIcon"
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+            <svg
+              id="closeIcon"
+              class="w-6 h-6 hidden"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden mt-4 pb-4 hidden">
+          <div
+            class="bg-white bg-opacity-10 rounded-2xl backdrop-blur-sm p-4 space-y-3"
+          >
+            <a
+              href="#home"
+              onclick="closeMobileMenu()"
+              class="block py-3 px-4 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors"
+            >
+              <div class="flex items-center space-x-3 space-x-reverse">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M10,20V14H14V20H19V12H22L12,3L2,12H5V20H10Z" />
+                </svg>
+                <span>خانه</span>
+              </div>
+            </a>
+            <a
+              href="#services"
+              onclick="closeMobileMenu()"
+              class="block py-3 px-4 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors"
+            >
+              <div class="flex items-center space-x-3 space-x-reverse">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12,2A3,3 0 0,1 15,5V11A3,3 0 0,1 12,14A3,3 0 0,1 9,11V5A3,3 0 0,1 12,2M19,11C19,14.53 16.39,17.44 13,17.93V21H11V17.93C7.61,17.44 5,14.53 5,11H7A5,5 0 0,0 12,16A5,5 0 0,0 17,11H19Z"
+                  />
+                </svg>
+                <span>خدمات</span>
+              </div>
+            </a>
+            <a
+              href="#about"
+              onclick="closeMobileMenu()"
+              class="block py-3 px-4 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors"
+            >
+              <div class="flex items-center space-x-3 space-x-reverse">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M11,17H13V11H11V17Z"
+                  />
+                </svg>
+                <span>درباره ما</span>
+              </div>
+            </a>
+            <a
+              href="#contact"
+              onclick="closeMobileMenu()"
+              class="block py-3 px-4 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors"
+            >
+              <div class="flex items-center space-x-3 space-x-reverse">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"
+                  />
+                </svg>
+                <span>تماس</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-20">
+      <div class="container mx-auto px-6 text-center">
+        <div class="fade-in">
+          <h2 class="text-5xl font-bold mb-6">پایان‌نامه و تحقیق با کیفیت</h2>
+          <p class="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
+            با تیم متخصص پروا پژو، پایان‌نامه و پروژه‌های تحقیقاتی خود را با
+            بالاترین کیفیت و در کمترین زمان تکمیل کنید
+          </p>
+          <div class="space-x-4 space-x-reverse">
+            <button
+              onclick="scrollToSection('contact')"
+              class="bg-white text-blue-600 px-8 py-3 rounded-full hover:bg-blue-50 transition-colors font-bold"
+            >
+              شروع همکاری
+            </button>
+            <button
+              onclick="scrollToSection('services')"
+              class="border-2 border-white text-white px-8 py-3 rounded-full hover:bg-white hover:text-blue-600 transition-colors font-bold"
+            >
+              مشاهده خدمات
+            </button>
+          </div>
+        </div>
+        <div class="mt-16 floating-animation">
+          <div
+            class="bg-white bg-opacity-10 p-8 rounded-2xl backdrop-blur-sm max-w-md mx-auto"
+          >
+            <svg
+              class="w-16 h-16 mx-auto mb-4 text-yellow-300"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+              />
+            </svg>
+            <p class="text-lg font-semibold">کیفیت تضمینی</p>
+            <p class="text-sm opacity-80">رضایت ۱۰۰٪ مشتریان</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-4xl font-bold text-gray-800 mb-4">خدمات ما</h3>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            تیم پروا پژو با سال‌ها تجربه در زمینه تحقیق و پژوهش، طیف گسترده‌ای
+            از خدمات تخصصی ارائه می‌دهد
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div
+            class="card-hover bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-2xl fade-in stagger-1"
+          >
+            <div
+              class="bg-blue-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">
+              نگارش پایان‌نامه
+            </h4>
+            <p class="text-gray-600 mb-4">
+              نگارش کامل پایان‌نامه‌های کارشناسی، کارشناسی ارشد و دکتری در تمامی
+              رشته‌ها
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>✓ انتخاب موضوع مناسب</li>
+              <li>✓ جمع‌آوری منابع معتبر</li>
+              <li>✓ نگارش اصولی و علمی</li>
+            </ul>
+          </div>
+
+          <div
+            class="card-hover bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-2xl fade-in stagger-2"
+          >
+            <div
+              class="bg-green-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.44,13.73L14.71,14H15.5L20.5,19L19,20.5L14,15.5V14.71L13.73,14.44C12.59,15.41 11.11,16 9.5,16A6.5,6.5 0 0,1 3,9.5A6.5,6.5 0 0,1 9.5,3M9.5,5C7,5 5,7 5,9.5C5,12 7,14 9.5,14C12,14 14,12 14,9.5C14,7 12,5 9.5,5Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">تحقیق و پژوهش</h4>
+            <p class="text-gray-600 mb-4">
+              انجام تحقیقات جامع و تخصصی در زمینه‌های مختلف علمی و دانشگاهی
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>✓ تحقیقات کتابخانه‌ای</li>
+              <li>✓ تحقیقات میدانی</li>
+              <li>✓ تجزیه و تحلیل داده‌ها</li>
+            </ul>
+          </div>
+
+          <div
+            class="card-hover bg-gradient-to-br from-purple-50 to-violet-100 p-8 rounded-2xl fade-in stagger-3"
+          >
+            <div
+              class="bg-purple-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12,2A3,3 0 0,1 15,5V11A3,3 0 0,1 12,14A3,3 0 0,1 9,11V5A3,3 0 0,1 12,2M19,11C19,14.53 16.39,17.44 13,17.93V21H11V17.93C7.61,17.44 5,14.53 5,11H7A5,5 0 0,0 12,16A5,5 0 0,0 17,11H19Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">مشاوره تخصصی</h4>
+            <p class="text-gray-600 mb-4">
+              مشاوره و راهنمایی در تمامی مراحل انجام پایان‌نامه و پروژه‌های
+              تحقیقاتی
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>✓ انتخاب موضوع</li>
+              <li>✓ روش‌شناسی تحقیق</li>
+              <li>✓ ویرایش و بازبینی</li>
+            </ul>
+          </div>
+
+          <div
+            class="card-hover bg-gradient-to-br from-orange-50 to-amber-100 p-8 rounded-2xl fade-in stagger-4"
+          >
+            <div
+              class="bg-orange-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M19,3H5C3.9,3 3,3.9 3,5V19C3,20.1 3.9,21 5,21H19C20.1,21 21,20.1 21,19V5C21,3.9 20.1,3 19,3M19,19H5V5H19V19M17,12H7V10H17V12M15,16H7V14H15V16M17,8H7V6H17V8Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">ترجمه تخصصی</h4>
+            <p class="text-gray-600 mb-4">
+              ترجمه متون علمی و تخصصی از انگلیسی به فارسی و بالعکس
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>✓ ترجمه مقالات</li>
+              <li>✓ ترجمه کتب علمی</li>
+              <li>✓ ویرایش ترجمه</li>
+            </ul>
+          </div>
+
+          <div
+            class="card-hover bg-gradient-to-br from-red-50 to-rose-100 p-8 rounded-2xl fade-in stagger-1"
+          >
+            <div
+              class="bg-red-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M3,3H21C21.53,3 22,3.47 22,4V20C22,20.53 21.53,21 21,21H3C2.47,21 2,20.53 2,20V4C2,3.47 2.47,3 3,3M12,6A3,3 0 0,0 9,9A3,3 0 0,0 12,12A3,3 0 0,0 15,9A3,3 0 0,0 12,6M6,17C6,15 10,13.9 12,13.9C14,13.9 18,15 18,17V18H6V17Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">آمار و تحلیل</h4>
+            <p class="text-gray-600 mb-4">
+              تجزیه و تحلیل آماری داده‌ها با استفاده از نرم‌افزارهای تخصصی
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>✓ تحلیل SPSS</li>
+              <li>✓ تحلیل R</li>
+              <li>✓ تفسیر نتایج</li>
+            </ul>
+          </div>
+
+          <div
+            class="card-hover bg-gradient-to-br from-teal-50 to-cyan-100 p-8 rounded-2xl fade-in stagger-2"
+          >
+            <div
+              class="bg-teal-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M11,16.5L18,9.5L16.59,8.09L11,13.67L7.91,10.59L6.5,12L11,16.5Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">ویرایش و تدوین</h4>
+            <p class="text-gray-600 mb-4">
+              ویرایش علمی و ادبی متون تحقیقاتی و پایان‌نامه‌ها
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>✓ ویرایش محتوایی</li>
+              <li>✓ ویرایش زبانی</li>
+              <li>✓ فرمت‌بندی</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Guide Section -->
+    <section id="guide" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-4xl font-bold text-gray-800 mb-4">
+            راهنمای کامل تحقیق و پایان‌نامه
+          </h3>
+          <p class="text-gray-600 max-w-3xl mx-auto">
+            راهنمای جامع و گام به گام برای انجام تحقیق، نگارش پایان‌نامه و تهیه
+            پروژه‌های علمی
+          </p>
+        </div>
+
+        <!-- Research Steps -->
+        <div class="grid lg:grid-cols-3 gap-8 mb-16">
+          <div
+            class="bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-2xl card-hover fade-in"
+          >
+            <div
+              class="bg-blue-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">عنوان پژوهش</h4>
+            <p class="text-gray-600 mb-4">
+              انتخاب عنوان مناسب با متغیرهای مشخص و محدودیت‌های واضح
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>• شامل متغیر مستقل و وابسته</li>
+              <li>• دارای محدودیت مشخص</li>
+              <li>• در حد یک خط تیتروار</li>
+              <li>• قابل اجرا و عملی</li>
+            </ul>
+          </div>
+
+          <div
+            class="bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-2xl card-hover fade-in stagger-1"
+          >
+            <div
+              class="bg-green-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.44,13.73L14.71,14H15.5L20.5,19L19,20.5L14,15.5V14.71L13.73,14.44C12.59,15.41 11.11,16 9.5,16A6.5,6.5 0 0,1 3,9.5A6.5,6.5 0 0,1 9.5,3M9.5,5C7,5 5,7 5,9.5C5,12 7,14 9.5,14C12,14 14,12 14,9.5C14,7 12,5 9.5,5Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">سرچ و تحقیق</h4>
+            <p class="text-gray-600 mb-4">
+              جستجو و گردآوری مطالب از منابع معتبر داخلی و خارجی
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>• کتاب‌ها و مقالات معتبر</li>
+              <li>• پایان‌نامه‌های مرتبط</li>
+              <li>• مجلات علمی داخلی و خارجی</li>
+              <li>• ارائه ایده‌های تازه</li>
+            </ul>
+          </div>
+
+          <div
+            class="bg-gradient-to-br from-purple-50 to-violet-100 p-8 rounded-2xl card-hover fade-in stagger-2"
+          >
+            <div
+              class="bg-purple-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M19,3H5C3.9,3 3,3.9 3,5V19C3,20.1 3.9,21 5,21H19C20.1,21 21,20.1 21,19V5C21,3.9 20.1,3 19,3M19,19H5V5H19V19M17,12H7V10H17V12M15,16H7V14H15V16M17,8H7V6H17V8Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-4">چهارچوب اصلی</h4>
+            <p class="text-gray-600 mb-4">
+              ساختار استاندارد پنج فصلی پایان‌نامه
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>• فصل اول: کلیات</li>
+              <li>• فصل دوم: پیشینه</li>
+              <li>• فصل سوم: روش‌شناسی</li>
+              <li>• فصل چهارم: یافته‌ها</li>
+              <li>• فصل پنجم: نتیجه‌گیری</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Detailed Chapters -->
+        <div class="bg-gray-50 rounded-3xl p-8 mb-16">
+          <h4 class="text-2xl font-bold text-gray-800 mb-8 text-center">
+            جزئیات فصول پایان‌نامه
+          </h4>
+
+          <div class="grid md:grid-cols-2 gap-8">
+            <div class="space-y-6">
+              <div class="bg-white p-6 rounded-xl shadow-sm">
+                <h5 class="text-lg font-bold text-blue-600 mb-3">
+                  فصل اول - کلیات
+                </h5>
+                <ul class="text-sm text-gray-600 space-y-2">
+                  <li>• مقدمه: پیشگفتاری کلی از موضوع</li>
+                  <li>• بیان مسئله: چالش پژوهشات انجام‌شده</li>
+                  <li>• اهمیت و ضرورت تحقیق</li>
+                  <li>• اهداف اصلی و فرعی</li>
+                  <li>• فرضیات تحقیق</li>
+                  <li>• تعریف مفاهیم (ثابت و عملیاتی)</li>
+                </ul>
+              </div>
+
+              <div class="bg-white p-6 rounded-xl shadow-sm">
+                <h5 class="text-lg font-bold text-green-600 mb-3">
+                  فصل دوم - پیشینه
+                </h5>
+                <ul class="text-sm text-gray-600 space-y-2">
+                  <li>• مبانی نظری: نظریه پژوهشگران پیشین</li>
+                  <li>• ادبیات پیشین: مطالعات محققان</li>
+                  <li>• یافته‌های محققان با ذکر منبع</li>
+                  <li>• تحلیل و نقد پژوهش‌های قبلی</li>
+                </ul>
+              </div>
+
+              <div class="bg-white p-6 rounded-xl shadow-sm">
+                <h5 class="text-lg font-bold text-purple-600 mb-3">
+                  فصل سوم - روش‌شناسی
+                </h5>
+                <ul class="text-sm text-gray-600 space-y-2">
+                  <li>• روش تحقیق: میدانی، کتابخانه‌ای، پرسشنامه</li>
+                  <li>• ابزار گردآوری داده‌ها</li>
+                  <li>• نرم‌افزار و آزمایشات</li>
+                  <li>• جامعه آماری، روایی، پایایی</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="space-y-6">
+              <div class="bg-white p-6 rounded-xl shadow-sm">
+                <h5 class="text-lg font-bold text-orange-600 mb-3">
+                  فصل چهارم - یافته‌ها
+                </h5>
+                <ul class="text-sm text-gray-600 space-y-2">
+                  <li>• یافته‌های تحقیق</li>
+                  <li>• آمار، جداول، نمودارها</li>
+                  <li>• پاسخ آزمایشگاه</li>
+                  <li>• خروجی نرم‌افزارها</li>
+                  <li>• تجزیه و تحلیل داده‌ها</li>
+                </ul>
+              </div>
+
+              <div class="bg-white p-6 rounded-xl shadow-sm">
+                <h5 class="text-lg font-bold text-red-600 mb-3">
+                  فصل پنجم - نتیجه‌گیری
+                </h5>
+                <ul class="text-sm text-gray-600 space-y-2">
+                  <li>• بحث: خلاصه یافته‌ها</li>
+                  <li>• پاسخ به فرضیات</li>
+                  <li>• نتیجه‌گیری: نتیجه اصلی تحقیق</li>
+                  <li>• محدودیت‌ها: موانع و مشکلات</li>
+                  <li>• پیشنهادات: برای تحقیقات آتی</li>
+                </ul>
+              </div>
+
+              <div class="bg-white p-6 rounded-xl shadow-sm">
+                <h5 class="text-lg font-bold text-teal-600 mb-3">
+                  بخش‌های تکمیلی
+                </h5>
+                <ul class="text-sm text-gray-600 space-y-2">
+                  <li>• چکیده: ۳۰۰-۵۰۰ کلمه</li>
+                  <li>• صفحات ابتدایی و فهرست</li>
+                  <li>• ضمائم و پیوست‌ها</li>
+                  <li>• منابع و رفرنس‌ها</li>
+                  <li>• بررسی ایرانداک</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Services -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-gradient-to-br from-indigo-50 to-blue-100 p-6 rounded-xl text-center card-hover fade-in"
+          >
+            <div
+              class="bg-indigo-500 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"
+                />
+              </svg>
+            </div>
+            <h5 class="font-bold text-gray-800 mb-2">پروپوزال</h5>
+            <p class="text-sm text-gray-600">خلاصه سه فصل اول پایان‌نامه</p>
+          </div>
+
+          <div
+            class="bg-gradient-to-br from-emerald-50 to-green-100 p-6 rounded-xl text-center card-hover fade-in stagger-1"
+          >
+            <div
+              class="bg-emerald-500 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M19,3H5C3.9,3 3,3.9 3,5V19C3,20.1 3.9,21 5,21H19C20.1,21 21,20.1 21,19V5C21,3.9 20.1,3 19,3M19,19H5V5H19V19M17,12H7V10H17V12M15,16H7V14H15V16M17,8H7V6H17V8Z"
+                />
+              </svg>
+            </div>
+            <h5 class="font-bold text-gray-800 mb-2">مقاله</h5>
+            <p class="text-sm text-gray-600">
+              خلاصه چهار فصل با تمرکز بر نوآوری
+            </p>
+          </div>
+
+          <div
+            class="bg-gradient-to-br from-violet-50 to-purple-100 p-6 rounded-xl text-center card-hover fade-in stagger-2"
+          >
+            <div
+              class="bg-violet-500 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12,2A3,3 0 0,1 15,5V11A3,3 0 0,1 12,14A3,3 0 0,1 9,11V5A3,3 0 0,1 12,2M19,11C19,14.53 16.39,17.44 13,17.93V21H11V17.93C7.61,17.44 5,14.53 5,11H7A5,5 0 0,0 12,16A5,5 0 0,0 17,11H19Z"
+                />
+              </svg>
+            </div>
+            <h5 class="font-bold text-gray-800 mb-2">ارائه تحقیق</h5>
+            <p class="text-sm text-gray-600">
+              پاورپوینت حرفه‌ای با چارت و نمودار
+            </p>
+          </div>
+
+          <div
+            class="bg-gradient-to-br from-amber-50 to-orange-100 p-6 rounded-xl text-center card-hover fade-in stagger-3"
+          >
+            <div
+              class="bg-amber-500 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M18,4V3A1,1 0 0,0 17,2H7A1,1 0 0,0 6,3V4H3V6H4V19A2,2 0 0,0 6,21H18A2,2 0 0,0 20,19V6H21V4H18M8,4H16V3H8V4Z"
+                />
+              </svg>
+            </div>
+            <h5 class="font-bold text-gray-800 mb-2">چاپ و تحویل</h5>
+            <p class="text-sm text-gray-600">نسخه پرینت طبق فرمت دانشگاه</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="fade-in">
+            <h3 class="text-4xl font-bold text-gray-800 mb-6">چرا پروا پژو؟</h3>
+            <p class="text-gray-600 mb-6 leading-relaxed">
+              تیم تخصصی پروا پژو با بیش از ۵ سال تجربه در زمینه تحقیق و پژوهش،
+              مرجع مطمئن دانشجویان و پژوهشگران برای انجام پروژه‌های علمی و
+              تحقیقاتی است.
+            </p>
+            <div class="space-y-4">
+              <div class="flex items-center space-x-3 space-x-reverse">
+                <div
+                  class="bg-green-500 w-6 h-6 rounded-full flex items-center justify-center"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z"
+                    />
+                  </svg>
+                </div>
+                <span class="text-gray-700">تیم متخصص و با تجربه</span>
+              </div>
+              <div class="flex items-center space-x-3 space-x-reverse">
+                <div
+                  class="bg-green-500 w-6 h-6 rounded-full flex items-center justify-center"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z"
+                    />
+                  </svg>
+                </div>
+                <span class="text-gray-700">تحویل به موقع پروژه‌ها</span>
+              </div>
+              <div class="flex items-center space-x-3 space-x-reverse">
+                <div
+                  class="bg-green-500 w-6 h-6 rounded-full flex items-center justify-center"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z"
+                    />
+                  </svg>
+                </div>
+                <span class="text-gray-700">پشتیبانی ۲۴ ساعته</span>
+              </div>
+              <div class="flex items-center space-x-3 space-x-reverse">
+                <div
+                  class="bg-green-500 w-6 h-6 rounded-full flex items-center justify-center"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z"
+                    />
+                  </svg>
+                </div>
+                <span class="text-gray-700">قیمت‌های رقابتی</span>
+              </div>
+            </div>
+          </div>
+          <div class="fade-in stagger-2">
+            <div class="bg-white p-8 rounded-2xl shadow-lg">
+              <div class="text-center mb-6">
+                <div
+                  class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4"
+                >
+                  <svg
+                    class="w-10 h-10 text-blue-600"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"
+                    />
+                  </svg>
+                </div>
+                <h4 class="text-2xl font-bold text-gray-800 mb-2">رویکرد ما</h4>
+              </div>
+              <div class="space-y-4">
+                <div class="border-r-4 border-blue-500 pr-4">
+                  <h5 class="font-semibold text-gray-800">کیفیت بالا</h5>
+                  <p class="text-sm text-gray-600">
+                    استفاده از معتبرترین منابع علمی
+                  </p>
+                </div>
+                <div class="border-r-4 border-green-500 pr-4">
+                  <h5 class="font-semibold text-gray-800">اصالت محتوا</h5>
+                  <p class="text-sm text-gray-600">
+                    تولید محتوای ۱۰۰٪ اصیل و منحصربه‌فرد
+                  </p>
+                </div>
+                <div class="border-r-4 border-purple-500 pr-4">
+                  <h5 class="font-semibold text-gray-800">پشتیبانی مداوم</h5>
+                  <p class="text-sm text-gray-600">همراهی تا پایان پروژه</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Terms and Conditions Section -->
+    <section id="terms" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-4xl font-bold text-gray-800 mb-4">
+            شرایط و نحوه همکاری
+          </h3>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            اطلاعات کامل درباره نحوه انجام کار، پرداخت و تحویل پروژه‌ها
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12">
+          <!-- Payment Terms -->
+          <div
+            class="bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-2xl card-hover fade-in"
+          >
+            <div
+              class="bg-blue-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M17,13H13V17H11V13H7V11H11V7H13V11H17V13Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-2xl font-bold text-gray-800 mb-6">نحوه پرداخت</h4>
+
+            <div class="space-y-6">
+              <div class="border-r-4 border-blue-500 pr-4">
+                <h5 class="font-bold text-gray-800 mb-2">💰 بیعانه شروع کار</h5>
+                <p class="text-gray-600">
+                  برای شروع پروژه، بیعانه واریز می‌شود
+                </p>
+              </div>
+
+              <div class="border-r-4 border-green-500 pr-4">
+                <h5 class="font-bold text-gray-800 mb-2">📊 تقسیم بندی مبلغ</h5>
+                <p class="text-gray-600">مبلغ کل بین فصل‌ها تقسیم می‌شود</p>
+              </div>
+
+              <div class="border-r-4 border-purple-500 pr-4">
+                <h5 class="font-bold text-gray-800 mb-2">
+                  📤 تحویل فصل به فصل
+                </h5>
+                <p class="text-gray-600">
+                  بعد از هر واریز، فصل مربوطه ارسال می‌شود
+                </p>
+              </div>
+
+              <div class="border-r-4 border-orange-500 pr-4">
+                <h5 class="font-bold text-gray-800 mb-2">
+                  💵 نگهداری ۳۰۰ هزار تومان
+                </h5>
+                <p class="text-gray-600">
+                  فقط ۳۰۰ هزار تومان انتهای کار برای فهرست‌زنی و تنظیم ورد
+                  نگه‌داری می‌شود
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Work Process -->
+          <div
+            class="bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-2xl card-hover fade-in stagger-1"
+          >
+            <div
+              class="bg-green-500 w-16 h-16 rounded-full flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"
+                />
+              </svg>
+            </div>
+            <h4 class="text-2xl font-bold text-gray-800 mb-6">
+              نحوه انجام کار
+            </h4>
+
+            <div class="space-y-6">
+              <div class="border-r-4 border-teal-500 pr-4">
+                <h5 class="font-bold text-gray-800 mb-2">
+                  📋 تعیین نوع پایان‌نامه
+                </h5>
+                <p class="text-gray-600">
+                  باید مشخص کنید سه فصلی یا پنج فصلی هستید
+                </p>
+              </div>
+
+              <div class="border-r-4 border-indigo-500 pr-4">
+                <h5 class="font-bold text-gray-800 mb-2">✍️ انجام نگارش</h5>
+                <p class="text-gray-600">فقط کار نگارش انجام می‌دهم</p>
+              </div>
+
+              <div class="border-r-4 border-pink-500 pr-4">
+                <h5 class="font-bold text-gray-800 mb-2">📁 تحویل فایل خام</h5>
+                <p class="text-gray-600">فایل خام پروژه تحویل داده می‌شود</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Services -->
+        <div class="mt-16 grid md:grid-cols-2 gap-8">
+          <div
+            class="bg-gradient-to-br from-emerald-50 to-green-100 p-8 rounded-2xl card-hover fade-in stagger-2"
+          >
+            <div class="flex items-center mb-6">
+              <div
+                class="bg-green-500 w-12 h-12 rounded-full flex items-center justify-center ml-4"
+              >
+                <svg
+                  class="w-6 h-6 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z"
+                  />
+                </svg>
+              </div>
+              <h4 class="text-xl font-bold text-gray-800">ویرایش رایگان</h4>
+            </div>
+            <p class="text-gray-600 mb-4">
+              ادیت‌های کوچیک به صورت رایگان انجام می‌شود
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>• اصلاح املایی و نگارشی</li>
+              <li>• تنظیمات جزئی فرمت</li>
+              <li>• اصلاح جملات کوتاه</li>
+            </ul>
+          </div>
+
+          <div
+            class="bg-gradient-to-br from-amber-50 to-orange-100 p-8 rounded-2xl card-hover fade-in stagger-3"
+          >
+            <div class="flex items-center mb-6">
+              <div
+                class="bg-amber-500 w-12 h-12 rounded-full flex items-center justify-center ml-4"
+              >
+                <svg
+                  class="w-6 h-6 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12,2C13.1,2 14,2.9 14,4C14,5.1 13.1,6 12,6C10.9,6 10,5.1 10,4C10,2.9 10.9,2 12,2M21,9V7L15,1H5C3.89,1 3,1.89 3,3V21A2,2 0 0,0 5,23H19A2,2 0 0,0 21,21V9M19,9H14V4H5V21H19V9Z"
+                  />
+                </svg>
+              </div>
+              <h4 class="text-xl font-bold text-gray-800">ویرایش اساسی</h4>
+            </div>
+            <p class="text-gray-600 mb-4">
+              اگر از بیس کار ایراد گرفته شود، هزینه ویرایش دارد
+            </p>
+            <ul class="text-sm text-gray-500 space-y-2">
+              <li>• تغییرات اساسی در محتوا</li>
+              <li>• بازنویسی بخش‌های عمده</li>
+              <li>• تغییر ساختار کلی</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Important Note -->
+        <div
+          class="mt-12 bg-gradient-to-r from-blue-500 to-purple-600 text-white p-8 rounded-2xl text-center fade-in stagger-4"
+        >
+          <div
+            class="bg-white bg-opacity-20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M13,14H11V10H13M13,18H11V16H13M1,21H23L12,2L1,21Z" />
+            </svg>
+          </div>
+          <h4 class="text-2xl font-bold mb-4">نکته مهم</h4>
+          <p class="text-lg opacity-90 max-w-3xl mx-auto">
+            لطفاً قبل از شروع همکاری، نوع پایان‌نامه (سه فصلی یا پنج فصلی) و
+            جزئیات پروژه خود را مشخص کنید تا بتوانیم بهترین خدمات را ارائه دهیم
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 gradient-bg text-white">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-4xl font-bold mb-4">تماس با ما</h3>
+          <p class="text-xl opacity-90">
+            آماده همکاری و پاسخگویی به سوالات شما هستیم
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12">
+          <div class="fade-in w-full">
+            <div class="space-y-8">
+              <div class="flex items-center space-x-4 space-x-reverse">
+                <div class="bg-white bg-opacity-20 p-4 rounded-full">
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold">تماس تلفنی</h4>
+                  <p class="opacity-80">
+                    <a href="tel:09397611077">۰۹۳۹-۷۶۱-۱۰۷۷</a>
+                    &nbsp;
+                    <a href="tel:02177283472">۰۲۱-۷۷۲-۸۳۴۷۲</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-4 space-x-reverse">
+                <div class="bg-white bg-opacity-20 p-4 rounded-full">
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold">ایمیل</h4>
+                  <a href="mailto:maedeprvas64@gmail.com" class="opacity-80"
+                    >maedeprvas64@gmail.com</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fade-in stagger-2 w-full flex justify-center">
+            <img
+              src="./assets/images/contact-us.png"
+              alt="contact"
+              class="w-[60%]"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <div class="flex items-center space-x-3 space-x-reverse mb-4">
+              <img src="./assets/images/logo.png" alt="logo" class="w-10" />
+              <h4 class="text-xl font-bold">تیم تخصصی پروا پژو</h4>
+            </div>
+            <p class="text-gray-400 leading-relaxed">
+              مرجع تخصصی تحقیق، پژوهش و نگارش پایان‌نامه با کیفیت بالا و تحویل
+              به موقع
+            </p>
+          </div>
+
+          <div>
+            <h5 class="text-lg font-semibold mb-4">خدمات</h5>
+            <ul class="space-y-2 text-gray-400">
+              <li>نگارش پایان‌نامه</li>
+              <li>تحقیق و پژوهش</li>
+              <li>مشاوره تخصصی</li>
+              <li>ترجمه علمی</li>
+              <li>تجزیه و تحلیل آماری</li>
+            </ul>
+          </div>
+
+          <div>
+            <h5 class="text-lg font-semibold mb-4">تماس با ما</h5>
+            <div class="space-y-2 text-gray-400">
+              <p>
+                📞
+                <a href="tel:0939-761-1077">۰۹۳۹-۷۶۱-۱۰۷۷</a>
+                &nbsp;
+                <a href="tel:02177283472">۰۲۱-۷۷۲-۸۳۴۷۲</a>
+              </p>
+              <a href="mailto:maedeprvas64@gmail.com"
+                >✉️ maedeprvas64@gmail.com</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400"
+        >
+          <p>&copy; 1404 تیم تخصصی پروا پژو. تمامی حقوق محفوظ است.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        function c() {
+          var b = a.contentDocument || a.contentWindow.document;
+          if (b) {
+            var d = b.createElement("script");
+            d.innerHTML =
+              "window.__CF$cv$params={r:'96e0a022401ce864',t:'MTc1NTAwODU1My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+            b.getElementsByTagName("head")[0].appendChild(d);
+          }
+        }
+        if (document.body) {
+          var a = document.createElement("iframe");
+          a.height = 1;
+          a.width = 1;
+          a.style.position = "absolute";
+          a.style.top = 0;
+          a.style.left = 0;
+          a.style.border = "none";
+          a.style.visibility = "hidden";
+          document.body.appendChild(a);
+          if ("loading" !== document.readyState) c();
+          else if (window.addEventListener)
+            document.addEventListener("DOMContentLoaded", c);
+          else {
+            var e = document.onreadystatechange || function () {};
+            document.onreadystatechange = function (b) {
+              e(b);
+              "loading" !== document.readyState &&
+                ((document.onreadystatechange = e), c());
+            };
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>
